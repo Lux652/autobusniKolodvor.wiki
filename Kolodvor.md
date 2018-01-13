@@ -1,6 +1,6 @@
 ## Projektni zadatak za izradu konstrukcijskih vježbi iz kolegija osnove web programiranja
 
-### ###Naziv zadatka - **Kolodvor**
+### Naziv zadatka - **Kolodvor**
 
 # Opis zadatka
 
