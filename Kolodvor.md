@@ -21,7 +21,10 @@ Udaljenost u kilometrima između 2 grada sa danim latitudama i longitudama se ra
   * Tip karet
   * Udaljenost u km između polazišta i odredišta
   * Cijena karte
+
 Kreiranu kartu potrebno je spremiti u bazu
+
+
 
   * **Pregled kreiranih karata**
 Omogućiti zaposleniku pregled kreiranih karata. U tabličnom obliku ispisati sve kreirane karte sortirane od najnovije kreirane do najstarije kreirane karte.
